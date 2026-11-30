@@ -41,7 +41,7 @@ export default function Hero() {
       className="relative min-h-screen flex flex-col overflow-hidden"
     >
       {/* Photo — full-bleed on the right, dissolving into the page (desktop only) */}
-      <div className="hidden lg:block absolute inset-y-0 right-0 w-[44%] pointer-events-none">
+      <div className="hidden lg:block absolute inset-y-0 right-0 w-[48%] pointer-events-none">
         <div className="relative w-full h-full hero-photo-mask">
           {!imageError ? (
             <Image
@@ -49,7 +49,7 @@ export default function Hero() {
               alt={`${personalInfo.name}, ${personalInfo.title}`}
               fill
               preload
-              sizes="44vw"
+              sizes="48vw"
               className="object-cover hero-photo-img"
               style={{ objectPosition: "50% 15%" }}
               onError={() => setImageError(true)}
