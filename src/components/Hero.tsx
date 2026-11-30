@@ -4,9 +4,25 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { personalInfo, highlights } from "@/data/resume";
+import { personalInfo, highlights, credentialTicker } from "@/data/resume";
 
 const swapWords = ["Engineer", "Builder", "Creator", "Innovator"];
+
+const container = {
+  hidden: {},
+  show: {
+    transition: { staggerChildren: 0.08, delayChildren: 0.05 },
+  },
+};
+
+const item = {
+  hidden: { opacity: 0, y: 14 },
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] as const },
+  },
+};
 
 export default function Hero() {
   const [currentWord, setCurrentWord] = useState(0);
@@ -22,49 +38,51 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex flex-col justify-center px-6 md:px-12 lg:px-24 overflow-hidden"
+      className="relative min-h-screen flex flex-col overflow-hidden"
     >
-      {/* Subtle background gradient */}
-      <div className="absolute inset-0 pointer-events-none">
-        <div
-          className="absolute top-1/4 right-0 w-[60%] h-[60%] opacity-[0.06] rounded-full blur-[120px]"
-          style={{
-            background:
-              "radial-gradient(circle, var(--color-accent), transparent)",
-          }}
-        />
+      {/* Photo — full-bleed on the right, dissolving into the page (desktop only) */}
+      <div className="hidden lg:block absolute inset-y-0 right-0 w-[44%] pointer-events-none">
+        <div className="relative w-full h-full hero-photo-mask">
+          {!imageError ? (
+            <Image
+              src="/profile.jpg"
+              alt={`${personalInfo.name}, ${personalInfo.title}`}
+              fill
+              preload
+              sizes="44vw"
+              className="object-cover hero-photo-img"
+              style={{ objectPosition: "50% 15%" }}
+              onError={() => setImageError(true)}
+            />
+          ) : null}
+        </div>
+        <div className="absolute inset-0 bg-gradient-to-br from-[var(--color-accent)]/[0.07] via-transparent to-transparent" />
       </div>
 
-      <div className="max-w-7xl mx-auto w-full relative z-10 pt-28 md:pt-32 pb-12 md:pb-16">
-        {/* Two-column editorial layout */}
-        <div className="grid lg:grid-cols-[1.4fr_1fr] gap-8 md:gap-12 lg:gap-20 items-center">
-          {/* Left — Text block with vertical accent stripe */}
-          <div className="border-l-2 lg:border-l border-[var(--color-accent)] pl-5 lg:pl-10">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, ease: "easeOut" }}
-              className="section-header mb-4"
-            >
+      <div className="relative z-10 flex-1 flex flex-col justify-center px-6 md:px-12 lg:px-24 pt-24 pb-10">
+        <motion.div
+          variants={container}
+          initial="hidden"
+          animate="show"
+          className="max-w-7xl mx-auto w-full lg:max-w-[56%]"
+        >
+          <div className="border-l-2 border-[var(--color-accent)] pl-5 lg:pl-9">
+            <motion.div variants={item} className="section-header mb-3.5">
               <span className="section-number">01</span>
               <span className="section-word">Portfolio</span>
             </motion.div>
 
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.05, ease: "easeOut" }}
-              className="inline-flex items-center gap-2.5 mb-6 rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-1.5 text-xs font-mono text-[var(--color-muted)]"
+              variants={item}
+              className="inline-flex items-center gap-2.5 mb-5 rounded-md border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-1.5 text-xs font-mono text-[var(--color-muted)]"
             >
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400/90" />
-              Currently: R&amp;D Intern @ JMP (SAS) &middot; Building I Got Next
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+              Currently: R&amp;D Intern @ JMP (SAS) &middot; Shipping Hicks Digital client work
             </motion.div>
 
             <motion.h1
-              className="editorial-heading text-[2.5rem] sm:text-5xl md:text-6xl lg:text-7xl leading-[1.05] tracking-tight mb-6 md:mb-8"
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.1, ease: "easeOut" }}
+              variants={item}
+              className="editorial-heading text-[2.5rem] sm:text-5xl md:text-6xl lg:text-[4.2rem] leading-[1.02] tracking-tight mb-5"
             >
               <span className="text-foreground">
                 {personalInfo.name.split(" ")[0]}
@@ -77,13 +95,13 @@ export default function Hero() {
                 /
               </span>
               <span
-                className="relative inline-block h-[1.25em] overflow-hidden"
-                style={{ verticalAlign: "-0.22em" }}
+                className="relative inline-block h-[1.2em] overflow-hidden"
+                style={{ verticalAlign: "-0.2em" }}
               >
                 <AnimatePresence mode="wait">
                   <motion.span
                     key={swapWords[currentWord]}
-                    className="inline-block text-accent leading-[1.25] pr-[0.08em]"
+                    className="inline-block text-accent leading-[1.2] pr-[0.08em]"
                     initial={{ y: "100%", opacity: 0 }}
                     animate={{ y: 0, opacity: 1 }}
                     exit={{ y: "-100%", opacity: 0 }}
@@ -96,28 +114,21 @@ export default function Hero() {
             </motion.h1>
 
             <motion.p
-              className="text-foreground text-lg md:text-xl max-w-xl leading-[1.75] mb-10"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.3, ease: "easeOut" }}
+              variants={item}
+              className="text-foreground text-lg md:text-xl max-w-xl leading-[1.65] mb-7"
             >
               {personalInfo.bio}
             </motion.p>
 
-            <motion.div
-              className="flex flex-wrap gap-3"
-              initial={{ opacity: 0, y: 15 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.5, ease: "easeOut" }}
-            >
-              <Link href="/contact" className="btn-pill btn-outline">
+            <motion.div variants={item} className="flex flex-wrap gap-3 mb-8">
+              <Link href="/contact" className="btn-pill btn-primary">
                 Get in Touch
               </Link>
               <a
                 href="https://calendly.com/daylenhicks10"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-pill btn-ghost"
+                className="btn-pill btn-outline"
                 aria-label="Book a call on Calendly"
               >
                 <svg
@@ -137,77 +148,53 @@ export default function Hero() {
                 Book a Call
               </a>
             </motion.div>
-          </div>
 
-          {/* Right — Profile photo */}
-          <motion.div
-            className="relative order-first lg:order-last w-full flex justify-center lg:justify-end"
-            initial={{ opacity: 0, x: 40 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.9, delay: 0.2, ease: "easeOut" }}
-          >
-            <div className="relative w-full max-w-[240px] sm:max-w-[300px] lg:max-w-[400px] aspect-[4/5]">
-              {/* Photo with gradient mask that fades into background */}
-              <div
-                className="absolute inset-0"
-                style={{
-                  WebkitMaskImage:
-                    "linear-gradient(to bottom right, black 40%, transparent 100%)",
-                  maskImage:
-                    "linear-gradient(to bottom right, black 40%, transparent 100%)",
-                }}
-              >
-                {!imageError ? (
-                  <Image
-                    src="/profile.jpg"
-                    alt={`${personalInfo.name}, ${personalInfo.title}`}
-                    fill
-                    sizes="(max-width: 640px) 240px, (max-width: 1024px) 300px, 400px"
-                    className="object-cover object-top"
-                    preload
-                    onError={() => setImageError(true)}
-                  />
-                ) : (
-                  <div className="absolute inset-0 flex items-center justify-center bg-[var(--color-surface)] border border-[var(--color-border)]">
-                    <span className="text-[8rem] lg:text-[10rem] font-semibold tracking-tight text-[var(--color-accent)] opacity-30">
-                      DH
-                    </span>
-                  </div>
-                )}
-              </div>
-              {/* Soft accent glow bottom-left */}
-              <div
-                className="absolute -bottom-4 -left-4 w-24 h-24 lg:w-32 lg:h-32 rounded-full opacity-40 blur-[60px] pointer-events-none"
-                style={{
-                  background:
-                    "radial-gradient(circle, var(--color-accent), transparent)",
-                }}
-              />
-            </div>
-          </motion.div>
-        </div>
-
-        {/* Stats — each in its own card */}
-        <motion.div
-          className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-5 mt-20 max-w-3xl"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.7 }}
-        >
-          {highlights.map((stat, i) => (
             <motion.div
-              key={stat.label}
-              className="stat-card text-center"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.8 + i * 0.1, duration: 0.5 }}
+              variants={item}
+              className="grid grid-cols-2 md:grid-cols-4 max-w-2xl rounded-md border border-[var(--color-border)] overflow-hidden"
             >
-              <p className="stat-number">{stat.value}</p>
-              <p className="stat-label">{stat.label}</p>
+              {highlights.map((stat, i) => (
+                <div
+                  key={stat.label}
+                  className={`text-center px-3 py-4 md:px-4 md:py-5 bg-[var(--color-surface)] ${
+                    i < highlights.length - 1
+                      ? "border-r border-[var(--color-border)]"
+                      : ""
+                  } ${stat.glow ? "bg-[var(--color-accent-soft)]" : ""}`}
+                >
+                  <p
+                    className={`stat-number text-xl md:text-[1.6rem] ${
+                      stat.glow ? "" : "text-foreground"
+                    }`}
+                  >
+                    {stat.value}
+                  </p>
+                  <p className="stat-label mt-1 text-[0.6rem] md:text-[0.65rem]">
+                    {stat.label}
+                  </p>
+                </div>
+              ))}
             </motion.div>
-          ))}
+          </div>
         </motion.div>
       </div>
+
+      {/* Credentials strip — fills the lower whitespace, doubles as a quick-scan summary */}
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.6, delay: 0.5 }}
+        className="relative z-10 border-t border-[var(--color-border)] bg-[var(--color-surface)]"
+      >
+        <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24 h-14 flex items-center gap-6 md:gap-10 overflow-x-auto font-mono text-[11px] md:text-xs text-[var(--color-muted)] tracking-wide whitespace-nowrap">
+          {credentialTicker.map((c) => (
+            <span key={c.label} className="shrink-0">
+              {c.label} &middot;{" "}
+              <span className="text-foreground font-medium">{c.value}</span>
+            </span>
+          ))}
+        </div>
+      </motion.div>
     </section>
   );
 }

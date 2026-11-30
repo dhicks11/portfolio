@@ -4,14 +4,21 @@ export const personalInfo = {
   email: "hicksdigital.dev@gmail.com",
   github: "https://github.com/dhicks11",
   linkedin: "https://linkedin.com/in/daylenhicks",
-  bio: "I'm a Computer Science student with a minor in Supply Chain Management at North Carolina A&T State University, passionate about building full-stack applications and working with AI systems. From winning hackathons and founding two companies — a B2B sports platform and an AI consulting firm — to winning 1st place and a $10K prize at the TMCF HBCU Innovation Challenge with a pitch to CSAA and Guidewire executives, I build products at the intersection of technology and community.",
+  bio: "I'm a Computer Science student at NC A&T. I built Kairos, an AI-agent security platform that won 1st place at HackNCAT 10.0, and I Got Next, a pickup basketball app running in 3 cities with 500+ players. I'm an R&D intern at JMP (SAS Institute), and I run Hicks Digital on the side, building sites and automations for small businesses.",
 };
 
 export const highlights = [
-  { value: "3x", label: "Competition Wins", glow: true },
-  { value: "$10K", label: "TMCF Challenge Prize" },
-  { value: "3", label: "Companies Founded" },
+  { value: "1st", label: "HackNCAT 10.0", glow: true },
+  { value: "500+", label: "I Got Next Users" },
+  { value: "$10K", label: "HBCU Challenge Win" },
   { value: "3.6", label: "GPA at NC A&T" },
+];
+
+export const credentialTicker = [
+  { label: "Founder", value: "Hicks Digital" },
+  { label: "R&D Intern", value: "JMP (SAS Institute)" },
+  { label: "1st Place", value: "HackNCAT 10.0" },
+  { label: "500+ Users", value: "I Got Next" },
 ];
 
 export const skills = [

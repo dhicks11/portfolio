@@ -16,7 +16,7 @@ export default function OGImage() {
           flexDirection: "column",
           justifyContent: "center",
           padding: "80px 100px",
-          backgroundColor: "#0C0C0E",
+          backgroundColor: "#FAF9F6",
           fontFamily: "system-ui, sans-serif",
         }}
       >
@@ -32,7 +32,7 @@ export default function OGImage() {
             style={{
               width: "24px",
               height: "2px",
-              backgroundColor: "#7C88E8",
+              backgroundColor: "#1F3A8F",
             }}
           />
           <span
@@ -41,7 +41,7 @@ export default function OGImage() {
               fontWeight: 600,
               letterSpacing: "0.15em",
               textTransform: "uppercase" as const,
-              color: "#7C88E8",
+              color: "#1F3A8F",
             }}
           >
             Portfolio
@@ -52,7 +52,7 @@ export default function OGImage() {
           style={{
             fontSize: "72px",
             fontWeight: 700,
-            color: "#f0f0f0",
+            color: "#14161A",
             lineHeight: 1.1,
             margin: 0,
           }}
@@ -64,7 +64,7 @@ export default function OGImage() {
           style={{
             fontSize: "36px",
             fontWeight: 500,
-            color: "#7C88E8",
+            color: "#1F3A8F",
             margin: "16px 0 0 0",
           }}
         >
@@ -74,7 +74,7 @@ export default function OGImage() {
         <p
           style={{
             fontSize: "22px",
-            color: "#888888",
+            color: "#5C6168",
             margin: "24px 0 0 0",
             maxWidth: "700px",
             lineHeight: 1.5,
@@ -89,13 +89,13 @@ export default function OGImage() {
             gap: "32px",
             marginTop: "48px",
             paddingTop: "32px",
-            borderTop: "1px solid #222222",
+            borderTop: "1px solid #DEDFE2",
           }}
         >
           {[
-            { value: "1st", label: "Place Hackathon" },
-            { value: "$10K", label: "TMCF Challenge Prize" },
-            { value: "500+", label: "Users Shipped" },
+            { value: "1st", label: "HackNCAT 10.0" },
+            { value: "500+", label: "I Got Next Users" },
+            { value: "$10K", label: "HBCU Challenge Win" },
           ].map((stat) => (
             <div
               key={stat.label}
@@ -110,7 +110,7 @@ export default function OGImage() {
                   fontSize: "40px",
                   fontWeight: 900,
                   color: "transparent",
-                  WebkitTextStroke: "2px #f0f0f0",
+                  WebkitTextStroke: "2px #14161A",
                 }}
               >
                 {stat.value}
@@ -120,7 +120,7 @@ export default function OGImage() {
                   fontSize: "11px",
                   textTransform: "uppercase" as const,
                   letterSpacing: "0.15em",
-                  color: "#888888",
+                  color: "#5C6168",
                   marginTop: "4px",
                 }}
               >
@@ -136,7 +136,7 @@ export default function OGImage() {
             bottom: "40px",
             right: "80px",
             fontSize: "16px",
-            color: "#555555",
+            color: "#9298A0",
           }}
         >
           daylenhicks.com
