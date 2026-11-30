@@ -41,7 +41,7 @@ export default function Hero() {
       className="relative min-h-screen flex flex-col overflow-hidden"
     >
       {/* Photo — full-bleed on the right, dissolving into the page (desktop only) */}
-      <div className="hidden lg:block absolute inset-y-0 right-0 w-[48%] pointer-events-none">
+      <div className="hidden lg:block absolute inset-y-0 right-0 w-[42%] pointer-events-none">
         <div className="relative w-full h-full hero-photo-mask">
           {!imageError ? (
             <Image
@@ -49,8 +49,8 @@ export default function Hero() {
               alt={`${personalInfo.name}, ${personalInfo.title}`}
               fill
               preload
-              sizes="48vw"
-              className="object-cover hero-photo-img"
+              sizes="42vw"
+              className="object-cover"
               style={{ objectPosition: "50% 15%" }}
               onError={() => setImageError(true)}
             />
@@ -64,7 +64,7 @@ export default function Hero() {
           variants={container}
           initial="hidden"
           animate="show"
-          className="max-w-7xl mx-auto w-full lg:max-w-[56%]"
+          className="w-full lg:max-w-[640px]"
         >
           <div className="border-l-2 border-[var(--color-accent)] pl-5 lg:pl-9">
             <motion.div variants={item} className="section-header mb-3.5">
@@ -151,7 +151,7 @@ export default function Hero() {
 
             <motion.div
               variants={item}
-              className="grid grid-cols-2 md:grid-cols-4 max-w-2xl rounded-md border border-[var(--color-border)] overflow-hidden"
+              className="grid grid-cols-3 max-w-xl rounded-md border border-[var(--color-border)] overflow-hidden"
             >
               {highlights.map((stat, i) => (
                 <div

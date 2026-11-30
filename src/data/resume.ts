@@ -4,12 +4,11 @@ export const personalInfo = {
   email: "hicksdigital.dev@gmail.com",
   github: "https://github.com/dhicks11",
   linkedin: "https://linkedin.com/in/daylenhicks",
-  bio: "I'm a Computer Science student at NC A&T. I built Kairos, an AI-agent security platform that won 1st place at HackNCAT 10.0, and I Got Next, a pickup basketball app running in 3 cities with 500+ players. I'm an R&D intern at JMP (SAS Institute), and I run Hicks Digital on the side, building sites and automations for small businesses.",
+  bio: "I'm a Computer Science student at NC A&T. I built Kairos, an AI-agent security platform that won 1st place at HackNCAT 10.0, and I Got Next, a pickup basketball platform live across multiple cities. I'm an R&D intern at JMP (SAS Institute), and I run Hicks Digital on the side, building sites and automations for small businesses.",
 };
 
 export const highlights = [
   { value: "1st", label: "HackNCAT 10.0", glow: true },
-  { value: "500+", label: "I Got Next Users" },
   { value: "$10K", label: "HBCU Challenge Win" },
   { value: "3.6", label: "GPA at NC A&T" },
 ];
@@ -18,7 +17,6 @@ export const credentialTicker = [
   { label: "Founder", value: "Hicks Digital" },
   { label: "R&D Intern", value: "JMP (SAS Institute)" },
   { label: "1st Place", value: "HackNCAT 10.0" },
-  { label: "500+ Users", value: "I Got Next" },
 ];
 
 export const skills = [
@@ -75,7 +73,7 @@ export const experience = [
     dates: "Jan. 2026 – Present",
     tech: "Next.js, TypeScript, React, Firebase, Stripe, Google Maps API, Airtable",
     bullets: [
-      "Scaled a full-stack pickup basketball platform to 500+ active players and 120 courts across 3 cities; shipped 18 routes including player map, facility dashboard, admin panel, and public profiles",
+      "Built and scaled a full-stack pickup basketball platform live across multiple cities; shipped 18 routes including player map, facility dashboard, admin panel, and public profiles",
       "Engineered B2B Stripe pipeline targeting YMCAs and parks & rec departments with 3 facility pricing tiers ($199–$699/mo) and a $5.99/mo player Pro tier; integrated Airtable for facility lead capture and CRM",
     ],
     liveUrl: "https://igotnextapp.vercel.app",
@@ -234,7 +232,7 @@ export const projects: Project[] = [
     date: "Jan. 2026 – Present",
     tech: ["Next.js", "TypeScript", "React", "Firebase", "Stripe", "Google Maps API", "Airtable"],
     bullets: [
-      "Full-stack pickup basketball platform scaled to 500+ active players and 120 courts across 3 cities — 18 routes including a live player map, facility dashboard, admin panel, and public profiles",
+      "Full-stack pickup basketball platform live across multiple cities — 18 routes including a live player map, facility dashboard, admin panel, and public profiles",
       "B2B Stripe pipeline for YMCAs and parks & rec departments with 3 facility pricing tiers ($199–$699/mo) and a $5.99/mo player Pro tier; Airtable-powered facility lead capture and CRM",
     ],
     liveUrl: "https://igotnextapp.vercel.app",

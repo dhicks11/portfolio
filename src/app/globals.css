@@ -397,12 +397,8 @@ button, a, input, select, textarea {
 
 /* ---------- Hero photo — dissolves into the page instead of sitting in a box ---------- */
 .hero-photo-mask {
-  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 20%);
-  mask-image: linear-gradient(to right, transparent 0%, black 20%);
-}
-
-.hero-photo-img {
-  filter: grayscale(1) contrast(1.12) brightness(1.03);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 38%);
+  mask-image: linear-gradient(to right, transparent 0%, black 38%);
 }
 
 /* ---------- Input accessibility ---------- */

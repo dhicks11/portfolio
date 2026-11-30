@@ -94,8 +94,8 @@ export default function OGImage() {
         >
           {[
             { value: "1st", label: "HackNCAT 10.0" },
-            { value: "500+", label: "I Got Next Users" },
             { value: "$10K", label: "HBCU Challenge Win" },
+            { value: "3.6", label: "GPA at NC A&T" },
           ].map((stat) => (
             <div
               key={stat.label}

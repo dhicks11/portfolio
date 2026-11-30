@@ -345,10 +345,10 @@ const stats = [
 
 const proofPoints = [
   {
-    value: "500+",
-    title: "Users on platforms we've built",
+    value: "1st",
+    title: "National hackathon win",
     description:
-      "Our founder built and scaled I Got Next — a full-stack sports platform serving 500+ active players and 120 facilities across 3 cities.",
+      "Our founder won 1st place at HackNCAT 10.0 (Cisco's AI-security track) for Kairos, an AI-agent security platform — real engineering, not templates.",
   },
   {
     value: "$10K",

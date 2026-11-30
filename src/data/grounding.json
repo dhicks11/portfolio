@@ -46,7 +46,7 @@
       "dates": "Jan. 2026 – Present",
       "location": "Remote",
       "highlights": [
-        "Scaled a full stack pickup basketball platform (Next.js, TypeScript, React, Firebase, Stripe, Google Maps API, Airtable) to 500+ active players and 120 courts across 3 cities; shipped 18 routes including player map, facility dashboard, admin panel, and public profiles",
+        "Built and scaled a full stack pickup basketball platform (Next.js, TypeScript, React, Firebase, Stripe, Google Maps API, Airtable) live across multiple cities; shipped 18 routes including player map, facility dashboard, admin panel, and public profiles",
         "Engineered a B2B Stripe pipeline targeting YMCAs and parks and rec departments with 3 facility pricing tiers ($199 to $699/mo) and a $5.99/mo player Pro tier; integrated Airtable for facility lead capture and CRM"
       ]
     },
