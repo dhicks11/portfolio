@@ -5,7 +5,7 @@ import { personalInfo, navLinks } from "@/data/resume";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-[var(--color-border)]">
+    <footer className="border-t border-[var(--color-border)] pb-20 md:pb-0">
       <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24 py-16">
         <div className="grid md:grid-cols-3 gap-12 mb-16">
           <div>

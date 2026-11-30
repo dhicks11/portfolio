@@ -30,7 +30,6 @@ const volunteerWork: VolunteerEntry[] = [
       "Partnered with Northampton County Schools to deliver an AI education session for students, focused on real-world applications and pathways into tech careers.",
     location: "Northampton County, NC",
     date: "Jul. 2026",
-    upcoming: true,
   },
   {
     organization: "First Presbyterian Church",
@@ -194,7 +193,7 @@ export default function Community() {
                       {item.activity}
                     </p>
                     {item.location && (
-                      <p className="text-xs text-[var(--color-hint)] mt-1 font-mono">
+                      <p className="text-xs text-[var(--color-muted)] mt-1 font-mono">
                         {item.location}
                       </p>
                     )}

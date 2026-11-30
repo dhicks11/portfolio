@@ -59,7 +59,7 @@ export default function Hero() {
         <div className="absolute inset-0 bg-gradient-to-br from-[var(--color-accent)]/[0.07] via-transparent to-transparent" />
       </div>
 
-      <div className="relative z-10 flex-1 flex flex-col justify-center px-6 md:px-12 lg:px-24 pt-24 pb-10">
+      <div className="relative z-10 flex-1 flex flex-col justify-center px-6 md:px-12 lg:px-24 pt-24 pb-24 md:pb-10">
         <motion.div
           variants={container}
           initial="hidden"

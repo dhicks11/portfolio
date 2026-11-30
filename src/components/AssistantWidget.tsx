@@ -192,7 +192,7 @@ export default function AssistantWidget() {
 
               {turns.length === 1 && !loading && (
                 <div className="space-y-2 pt-1">
-                  <p className="px-1 text-[11px] font-medium uppercase tracking-wider text-[var(--color-hint)]">
+                  <p className="px-1 text-[11px] font-medium uppercase tracking-wider text-[var(--color-muted)]">
                     Suggested
                   </p>
                   {SUGGESTED_QUESTIONS.map((q) => (

@@ -120,6 +120,18 @@ const serviceJsonLd = {
       },
       {
         "@type": "Offer",
+        price: "15",
+        priceCurrency: "USD",
+        itemOffered: { "@type": "Service", name: "Portfolio / Landing Page Roast" },
+      },
+      {
+        "@type": "Offer",
+        price: "300",
+        priceCurrency: "USD",
+        itemOffered: { "@type": "Service", name: "AI Literacy Workshop" },
+      },
+      {
+        "@type": "Offer",
         price: "300",
         priceCurrency: "USD",
         itemOffered: { "@type": "Service", name: "AI Appointment & Follow-Up Automation" },
@@ -261,7 +273,8 @@ const services = [
     price: "$300",
     priceLabel: "/ session",
     badge: "Schools & orgs",
-    stripeUrl: "https://buy.stripe.com/4gM5kE4O78Ui8QZ2Yn3F606",
+    stripeUrl: "https://calendly.com/daylenhicks10",
+    buttonLabel: "Book a Call",
   },
   {
     number: "04",
@@ -337,7 +350,7 @@ const processSteps = [
 ];
 
 const stats = [
-  { value: "48hr", label: "Avg. Delivery" },
+  { value: "48hr", label: "Career Services Turnaround" },
   { value: "8+", label: "Services" },
   { value: "$10", label: "Starting At" },
   { value: "24hr", label: "Free Audit Turnaround" },
@@ -360,13 +373,13 @@ const proofPoints = [
     value: "30+",
     title: "Students trained in AI",
     description:
-      "We deliver hands-on AI literacy workshops for schools and community organizations across North Carolina.",
+      "Delivered a hands-on AI literacy workshop to 30+ students (Boys 2 Men, Roanoke Rapids) — and built to repeat for schools and community organizations across North Carolina.",
   },
   {
     value: "R&D",
     title: "Real engineering background",
     description:
-      "Built by a software engineer with R&D experience at JMP (SAS Institute) — not a template reseller. Your site is engineered, not assembled.",
+      "Built by a CS student with an R&D internship at JMP (SAS Institute) — not a template reseller. Your site is engineered, not assembled.",
   },
 ];
 
@@ -782,12 +795,12 @@ export default function ServicesPage() {
         </section>
 
         {/* Footer */}
-        <footer className="border-t border-card-border">
+        <footer className="border-t border-card-border pb-20 md:pb-0">
           <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-muted">
             <p>
-              &copy; {new Date().getFullYear()} Hicks Digital. Serving
-              Greensboro, Halifax County &amp; all of North Carolina — remote
-              friendly.
+              &copy; {new Date().getFullYear()}{" "}
+              Hicks Digital. Serving Greensboro, Halifax County &amp; all of
+              North Carolina — remote friendly.
             </p>
             <div className="flex gap-6">
               <a href="/terms" className="hover:text-accent transition-colors">

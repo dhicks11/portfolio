@@ -70,11 +70,11 @@ export default function Contact() {
             <span className="section-number">01</span>
             <span className="section-word">Contact</span>
           </div>
-          <h2 className="editorial-heading text-4xl md:text-5xl lg:text-6xl mt-4 leading-[1.1]">
+          <h1 className="editorial-heading text-4xl md:text-5xl lg:text-6xl mt-4 leading-[1.1]">
             Let&apos;s build something
             <br />
             <span className="text-accent">together</span>
-          </h2>
+          </h1>
         </div>
         <p className="text-[var(--color-muted)] max-w-md text-base leading-[1.75]">
           I&apos;m always open to new opportunities, collaborations, and

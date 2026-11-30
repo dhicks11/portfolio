@@ -30,7 +30,7 @@ const projects = [
   {
     label: "Services",
     href: "https://daylenhicks.com/services",
-    description: "Web dev, AI automation, SEO — starting at $5",
+    description: "Web dev, AI automation, SEO — starting at $10",
     tag: "Hire Me",
   },
 ];

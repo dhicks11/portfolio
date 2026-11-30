@@ -13,16 +13,16 @@ export default function About() {
             <span className="section-number">01</span>
             <span className="section-word">About</span>
           </div>
-          <h2 className="editorial-heading text-4xl md:text-5xl lg:text-6xl mt-6 mb-8 leading-[1.1]">
+          <h1 className="editorial-heading text-4xl md:text-5xl lg:text-6xl mt-6 mb-8 leading-[1.1]">
             Crafting digital
             <br />
             experiences with
             <br />
             <span className="text-accent">purpose</span>
-          </h2>
+          </h1>
           <p className="text-[var(--color-muted)] text-base leading-[1.75] max-w-md">
-            A Computer Science student, founder, and AI consultant building at
-            the intersection of technology and community.
+            A Computer Science student who founded two companies and still
+            finds time to teach AI workshops back home in Halifax County.
           </p>
         </div>
 

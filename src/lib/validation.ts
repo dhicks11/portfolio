@@ -53,54 +53,11 @@ export function validateMessage(raw: string, required = true): { valid: boolean;
   return { valid: true, value };
 }
 
-const ALLOWED_TIME_SLOTS = new Set([
-  "9:00 AM", "9:30 AM", "10:00 AM", "10:30 AM",
-  "11:00 AM", "11:30 AM", "12:00 PM", "12:30 PM",
-  "1:00 PM", "1:30 PM", "2:00 PM", "2:30 PM",
-  "3:00 PM", "3:30 PM", "4:00 PM", "4:30 PM", "5:00 PM",
-]);
-
-const ALLOWED_MEETING_TYPES = new Set([
-  "Consultation", "Project Discussion", "Coffee Chat", "Interview",
-]);
-
-/** Validate a time slot is one of the allowed values. */
-export function validateTimeSlot(raw: string): { valid: boolean; value: string; error?: string } {
-  const value = sanitize(raw);
-  if (!ALLOWED_TIME_SLOTS.has(value)) return { valid: false, value, error: "Invalid time slot." };
-  return { valid: true, value };
-}
-
-/** Validate a meeting type is one of the allowed values. */
-export function validateMeetingType(raw: string): { valid: boolean; value: string; error?: string } {
-  const value = sanitize(raw);
-  if (!ALLOWED_MEETING_TYPES.has(value)) return { valid: false, value, error: "Invalid meeting type." };
-  return { valid: true, value };
-}
-
-/** Validate a date string and ensure it's a future weekday. */
-export function validateBookingDate(raw: string): { valid: boolean; value: string; date?: Date; error?: string } {
-  const value = sanitize(raw);
-  const parsed = new Date(value);
-
-  if (isNaN(parsed.getTime())) return { valid: false, value, error: "Invalid date." };
-
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  if (parsed < today) return { valid: false, value, error: "Date must be in the future." };
-
-  const day = parsed.getDay();
-  if (day === 0 || day === 6) return { valid: false, value, error: "Weekends are not available." };
-
-  return { valid: true, value, date: parsed };
-}
-
 // ---------------------------------------------------------------------------
 // Rate limiting — Upstash Redis (production) or in-memory (dev/fallback)
 // ---------------------------------------------------------------------------
 
 let ratelimitContact: Ratelimit | null = null;
-let ratelimitBooking: Ratelimit | null = null;
 let ratelimitAssistant: Ratelimit | null = null;
 
 if (process.env.UPSTASH_REDIS_REST_URL && process.env.UPSTASH_REDIS_REST_TOKEN) {
@@ -113,12 +70,6 @@ if (process.env.UPSTASH_REDIS_REST_URL && process.env.UPSTASH_REDIS_REST_TOKEN) 
     redis,
     limiter: Ratelimit.slidingWindow(5, "60 s"),
     prefix: "rl:contact",
-  });
-
-  ratelimitBooking = new Ratelimit({
-    redis,
-    limiter: Ratelimit.slidingWindow(3, "60 s"),
-    prefix: "rl:booking",
   });
 
   ratelimitAssistant = new Ratelimit({
@@ -146,7 +97,6 @@ function memoryRateLimit(key: string, max: number, windowMs: number): boolean {
 
 const RATE_LIMITS = {
   contact: { limiter: () => ratelimitContact, max: 5 },
-  booking: { limiter: () => ratelimitBooking, max: 3 },
   assistant: { limiter: () => ratelimitAssistant, max: 10 },
 } as const;
 

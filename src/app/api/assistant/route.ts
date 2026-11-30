@@ -8,7 +8,7 @@ const MAX_QUESTION_LENGTH = 500;
 const MAX_HISTORY_TURNS = 6;
 
 const FALLBACK_MESSAGE =
-  "The assistant is unavailable right now. Please reach out directly through the contact section or email daylenhicks10@gmail.com.";
+  "The assistant is unavailable right now. Please reach out directly through the contact section or email hicksdigital.dev@gmail.com.";
 
 // Keep the system prompt static across requests so prompt caching can do its job.
 const SYSTEM_PROMPT = `You are the AI assistant on Daylen Hicks's portfolio site, daylenhicks.com. You help recruiters, hiring managers, and visitors quickly understand Daylen's background, skills, and projects.

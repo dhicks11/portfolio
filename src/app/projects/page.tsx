@@ -15,7 +15,7 @@ export default function ProjectsPage() {
     <>
       <Navbar />
       <main id="main-content" className="pt-20">
-        <Projects />
+        <Projects isMainHeading />
       </main>
       <Footer />
     </>

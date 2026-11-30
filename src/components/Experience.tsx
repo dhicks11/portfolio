@@ -19,12 +19,12 @@ export default function Experience() {
               <span className="section-number">01</span>
               <span className="section-word">Experience</span>
             </div>
-            <h2 className="editorial-heading text-4xl md:text-5xl lg:text-6xl mt-4 leading-[1.1]">
+            <h1 className="editorial-heading text-4xl md:text-5xl lg:text-6xl mt-4 leading-[1.1]">
               Where
               <br />
               I&apos;ve{" "}
               <span className="text-accent">worked</span>
-            </h2>
+            </h1>
             <p className="text-[var(--color-muted)] mt-6 max-w-sm leading-[1.75]">
               From AI engineering at scale to founding products from scratch.
             </p>
@@ -46,7 +46,7 @@ export default function Experience() {
               <p className="font-mono text-xs md:text-sm text-accent tracking-wide mb-1">
                 {job.dates}
               </p>
-              <p className="font-mono text-xs text-[var(--color-hint)] mb-4">
+              <p className="font-mono text-xs text-[var(--color-muted)] mb-4">
                 {job.location}
               </p>
 

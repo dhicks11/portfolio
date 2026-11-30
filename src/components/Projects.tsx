@@ -9,10 +9,12 @@ import { projects } from "@/data/resume";
 interface ProjectsProps {
   limit?: number;
   showViewAll?: boolean;
+  isMainHeading?: boolean;
 }
 
-export default function Projects({ limit, showViewAll = false }: ProjectsProps) {
+export default function Projects({ limit, showViewAll = false, isMainHeading = false }: ProjectsProps) {
   const shown = limit ? projects.slice(0, limit) : projects;
+  const HeadingTag = isMainHeading ? "h1" : "h2";
   return (
     <SectionWrapper id="projects">
       <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-16">
@@ -21,11 +23,11 @@ export default function Projects({ limit, showViewAll = false }: ProjectsProps) 
             <span className="section-number">01</span>
             <span className="section-word">Work</span>
           </div>
-          <h2 className="editorial-heading text-4xl md:text-5xl lg:text-6xl mt-4 leading-[1.1]">
+          <HeadingTag className="editorial-heading text-4xl md:text-5xl lg:text-6xl mt-4 leading-[1.1]">
             Featured
             <br />
             <span className="text-accent">Projects</span>
-          </h2>
+          </HeadingTag>
         </div>
         <p className="text-[var(--color-muted)] max-w-md text-base leading-[1.75]">
           A selection of projects built at hackathons and beyond — from
