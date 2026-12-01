@@ -59,8 +59,8 @@ export const experience = [
     dates: "May 2026 – Present",
     tech: "Python, JSL, Perl, XML/DITA, Oxygen XML, Perforce, Jira, Confluence",
     bullets: [
-      "Engineered Python menucascade automation for the FrameMaker-to-oXygen XML/DITA migration: a documented production run converted 1,574 menu paths across 52 files with 0 failures, and a later full-corpus dry run covered 1,648 files with 1,288 conversions across 297 files; featured in the JMP R&D Development Update",
-      "Built XML/DITA analysis tooling that scanned 1,826 files (1,821 parsed, 5 parse errors), analyzed 64 unique elements and 271,066 element instances, and surfaced 550 unused-element review candidates; the XML Book Analyzer linted 21 books and surfaced 2,592 issues, and I caught and corrected a counting error to verify 1,747 top-level topics",
+      "Engineered Python menucascade automation for the FrameMaker-to-oXygen XML/DITA migration — a production run converted 1,574 menu paths across 52 files with 0 failures; featured in the JMP R&D Development Update",
+      "Built XML/DITA analysis tooling that scanned 1,826 files and 271,066 element instances to surface unused-element review candidates; a companion linter across 21 books caught a counting error before it shipped",
       "JMP-12987: standardized date formats across 37 JMP sample data tables and 72 columns; final validation showed no remaining flagged tables and unchanged row and column structures",
       "JMPDOC-3428: grew a screenshot task into a centralized comparison and review workflow for JMP 2027 accessibility and UI changes, with automated comparison statuses, side-by-side and difference review, retake tracking, and manual-review fallbacks",
       "Used AI as an engineering accelerator (prototyping, edge cases, unfamiliar tech) while owning success criteria, testing against real documentation, and validation; subject-matter experts reviewed every tool before production use. Turned manual steps into dry-run workflows, linters, dashboards, and audit reports",

@@ -26,23 +26,7 @@ export default function Education() {
         transition={{ duration: 0.6 }}
       >
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-          <div className="flex items-start gap-5">
-            <div className="w-14 h-14 rounded-xl bg-[var(--color-accent-soft)] border border-[rgba(31,58,143,0.3)] flex items-center justify-center shrink-0">
-              <svg
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.5"
-                className="text-accent"
-                aria-hidden="true"
-              >
-                <path d="M12 2L2 7l10 5 10-5-10-5z" />
-                <path d="M2 17l10 5 10-5" />
-                <path d="M2 12l10 5 10-5" />
-              </svg>
-            </div>
+          <div className="flex items-start gap-5 border-l-2 border-accent pl-5">
             <div>
               <div className="flex items-center gap-3 mb-1">
                 <span className="award-badge">Certified</span>

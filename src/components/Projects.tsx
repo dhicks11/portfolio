@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import SectionWrapper from "./SectionWrapper";
+import VideoEmbed from "./VideoEmbed";
 import { projects } from "@/data/resume";
 
 interface ProjectsProps {
@@ -81,15 +82,10 @@ export default function Projects({ limit, showViewAll = false, isMainHeading = f
 
               {/* Demo video embed if available */}
               {project.videoEmbedUrl && (
-                <div className="relative mb-6 rounded-lg overflow-hidden border border-[var(--color-border)] aspect-video">
-                  <iframe
-                    src={project.videoEmbedUrl}
-                    title={`${project.name} — demo video`}
-                    allow="autoplay"
-                    allowFullScreen
-                    className="absolute inset-0 h-full w-full"
-                  />
-                </div>
+                <VideoEmbed
+                  embedUrl={project.videoEmbedUrl}
+                  title={`${project.name} — demo video`}
+                />
               )}
 
               {/* Project image if available */}

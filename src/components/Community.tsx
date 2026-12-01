@@ -41,55 +41,16 @@ const volunteerWork: VolunteerEntry[] = [
 
 const services = [
   {
-    icon: (
-      <svg
-        width="28"
-        height="28"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.5"
-      >
-        <path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z" />
-      </svg>
-    ),
     title: "College Transition Guidance",
     description:
       "Helping high school students navigate the leap to college — from applications and scholarships to what the first semester actually looks like. I made this transition from a rural community and want to make it smoother for the next generation.",
   },
   {
-    icon: (
-      <svg
-        width="28"
-        height="28"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.5"
-      >
-        <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
-        <circle cx="9" cy="7" r="4" />
-        <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
-      </svg>
-    ),
     title: "Motivational Speaking",
     description:
       "Sharing my journey from Northampton County to NC A&T, hackathon stages, and the tech industry. Available for schools, youth programs, and community organizations looking to inspire the next wave of builders.",
   },
   {
-    icon: (
-      <svg
-        width="28"
-        height="28"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.5"
-      >
-        <circle cx="12" cy="12" r="10" />
-        <path d="M12 16v-4M12 8h.01" />
-      </svg>
-    ),
     title: "General Consultations",
     description:
       "One-on-one conversations about getting into tech, choosing a major, building a portfolio, or starting your first project. No question is too basic — I'm here to help you get started.",
@@ -128,9 +89,9 @@ export default function Community() {
             viewport={{ once: true }}
             transition={{ delay: i * 0.1, duration: 0.6, ease: "easeOut" }}
           >
-            <div className="w-14 h-14 rounded-xl bg-[var(--color-accent-soft)] border border-[rgba(31,58,143,0.3)] flex items-center justify-center text-accent mb-6">
-              {service.icon}
-            </div>
+            <span className="text-5xl font-bold text-accent/15 leading-none block mb-4 font-mono">
+              0{i + 1}
+            </span>
             <h3 className="editorial-heading text-xl mb-3">{service.title}</h3>
             <p className="text-foreground leading-[1.75] flex-1">
               {service.description}
@@ -166,20 +127,7 @@ export default function Community() {
                 </div>
               )}
               <div className="p-6 md:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-xl bg-[var(--color-accent-soft)] border border-[rgba(31,58,143,0.3)] flex items-center justify-center text-accent shrink-0">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.5"
-                      aria-hidden="true"
-                    >
-                      <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
-                    </svg>
-                  </div>
+                <div className="flex items-start gap-4 border-l-2 border-accent pl-4">
                   <div>
                     <div className="flex flex-wrap items-center gap-2">
                       <p className="editorial-heading text-lg">

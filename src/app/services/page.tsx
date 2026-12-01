@@ -208,12 +208,6 @@ const services = [
   {
     number: "01",
     tag: "Local SEO",
-    icon: (
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
-        <circle cx="12" cy="10" r="3" />
-      </svg>
-    ),
     title: "Google Business Profile Setup",
     description:
       "Most local businesses are invisible on Google Maps. We fix that in under an hour — and customers start finding you the same week.",
@@ -232,11 +226,6 @@ const services = [
   {
     number: "02",
     tag: "Ongoing",
-    icon: (
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
-      </svg>
-    ),
     title: "Monthly SEO Retainer",
     description:
       "Rankings don't maintain themselves. We keep your Google presence growing every month so new customers keep finding you — without you lifting a finger.",
@@ -255,12 +244,6 @@ const services = [
   {
     number: "03",
     tag: "Community",
-    icon: (
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-        <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-        <path d="M6 12v5c3 3 9 3 12 0v-5" />
-      </svg>
-    ),
     title: "AI Literacy Workshop",
     description:
       "Hands-on AI training for students, community organizations, and small business teams. Practical, not theoretical — participants leave knowing how to use these tools.",
@@ -279,13 +262,6 @@ const services = [
   {
     number: "04",
     tag: "Foundation",
-    icon: (
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-        <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
-        <line x1="8" y1="21" x2="16" y2="21" />
-        <line x1="12" y1="17" x2="12" y2="21" />
-      </svg>
-    ),
     title: "Website Design & Development",
     description:
       "Your website is your first impression. We build fast, mobile-first sites designed to rank on Google and convert visitors into paying customers.",
@@ -612,12 +588,12 @@ export default function ServicesPage() {
                 key={service.number}
                 className="p-8 md:p-10 border-b border-r border-card-border hover:bg-surface transition-colors group"
               >
-                <p className="text-[10px] tracking-[0.2em] uppercase text-accent mb-6 font-mono opacity-70">
-                  {service.number} / {service.tag}
+                <span className="text-5xl font-bold text-accent/15 leading-none block mb-4 font-mono">
+                  {service.number}
+                </span>
+                <p className="text-[10px] tracking-[0.2em] uppercase text-accent mb-5 font-mono opacity-70">
+                  {service.tag}
                 </p>
-                <div className="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center text-accent mb-5">
-                  {service.icon}
-                </div>
                 <h3 className="text-xl font-bold mb-3">{service.title}</h3>
                 <p className="text-sm text-muted leading-relaxed mb-6">
                   {service.description}
@@ -658,15 +634,12 @@ export default function ServicesPage() {
             {/* Featured full-width card */}
             <div className="md:col-span-2 grid grid-cols-1 md:grid-cols-2 border-b border-card-border hover:bg-surface transition-colors group">
               <div className="p-8 md:p-10">
-                <p className="text-[10px] tracking-[0.2em] uppercase text-accent mb-6 font-mono opacity-70">
-                  {featuredService.number} / {featuredService.tag}
+                <span className="text-5xl font-bold text-accent/15 leading-none block mb-4 font-mono">
+                  {featuredService.number}
+                </span>
+                <p className="text-[10px] tracking-[0.2em] uppercase text-accent mb-5 font-mono opacity-70">
+                  {featuredService.tag}
                 </p>
-                <div className="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center text-accent mb-5">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-                    <path d="M7 11V7a5 5 0 0110 0v4" />
-                  </svg>
-                </div>
                 <h3 className="text-xl font-bold mb-3">
                   {featuredService.title}
                 </h3>

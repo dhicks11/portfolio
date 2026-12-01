@@ -38,9 +38,9 @@ const securityHeaders = [
     value: [
       "default-src 'self'",
       "script-src 'self' 'unsafe-inline' https://js.stripe.com",
-      "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-      "font-src 'self' https://fonts.gstatic.com",
-      "img-src 'self' data: blob: https://buy.stripe.com",
+      "style-src 'self' 'unsafe-inline'",
+      "font-src 'self'",
+      "img-src 'self' data: blob: https://buy.stripe.com https://img.youtube.com",
       "media-src 'self' https://youtu.be https://www.youtube.com https://youtube.com",
       "frame-src 'self' https://calendly.com https://www.youtube.com https://youtube.com https://js.stripe.com",
       "connect-src 'self' https://api.stripe.com",
