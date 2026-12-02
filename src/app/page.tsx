@@ -2,6 +2,10 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Marquee from "@/components/Marquee";
 import Projects from "@/components/Projects";
+import ImpactStrip from "@/components/ImpactStrip";
+import Modes from "@/components/Modes";
+import Story from "@/components/Story";
+import TrophyCase from "@/components/TrophyCase";
 import Footer from "@/components/Footer";
 
 const tickerItems = [
@@ -27,7 +31,11 @@ export default function Home() {
       <main id="main-content">
         <Hero />
         <Marquee items={tickerItems} />
+        <ImpactStrip />
         <Projects limit={3} showViewAll />
+        <Modes />
+        <Story />
+        <TrophyCase />
       </main>
       <Footer />
     </>

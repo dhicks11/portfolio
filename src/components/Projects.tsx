@@ -53,6 +53,9 @@ export default function Projects({ limit, showViewAll = false, isMainHeading = f
               {/* Top row: badge + date + arrow */}
               <div className="flex items-center justify-between mb-2">
                 <div className="flex items-center gap-3 flex-wrap">
+                  <span className="project-index" aria-hidden="true">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
                   {project.event && (
                     <span className="award-badge">{project.event}</span>
                   )}
@@ -132,6 +135,17 @@ export default function Projects({ limit, showViewAll = false, isMainHeading = f
                   <p key={j}>{bullet}</p>
                 ))}
               </div>
+
+              {project.metrics && project.metrics.length > 0 && (
+                <ul className="flex flex-wrap gap-3 mb-6" aria-label="Key results">
+                  {project.metrics.map((m) => (
+                    <li key={m.label} className="metric-chip">
+                      <span className="metric-chip-value">{m.value}</span>
+                      <span className="metric-chip-label">{m.label}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
 
               {/* Tech tags */}
               <div className="flex flex-wrap gap-2 mb-6">

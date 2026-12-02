@@ -71,7 +71,7 @@ const serviceJsonLd = {
   "@type": "ProfessionalService",
   name: "Hicks Digital",
   url: "https://daylenhicks.com/services",
-  image: "https://daylenhicks.com/profile.jpg",
+  image: "https://daylenhicks.com/profile-color.jpg",
   description:
     "Web design, local SEO, AI automation, and career services for small businesses and professionals in Greensboro, Halifax County, and across North Carolina.",
   email: "hicksdigital.dev@gmail.com",

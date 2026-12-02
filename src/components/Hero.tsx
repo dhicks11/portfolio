@@ -45,7 +45,7 @@ export default function Hero() {
         <div className="relative w-full h-full hero-photo-mask">
           {!imageError ? (
             <Image
-              src="/profile.jpg"
+              src="/profile-color.jpg"
               alt={`${personalInfo.name}, ${personalInfo.title}`}
               fill
               preload
@@ -56,7 +56,6 @@ export default function Hero() {
             />
           ) : null}
         </div>
-        <div className="absolute inset-0 bg-gradient-to-br from-[var(--color-accent)]/[0.07] via-transparent to-transparent" />
       </div>
 
       <div className="relative z-10 flex-1 flex flex-col justify-center px-6 md:px-12 lg:px-24 pt-24 pb-24 md:pb-10">

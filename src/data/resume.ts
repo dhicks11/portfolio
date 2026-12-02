@@ -134,6 +134,7 @@ interface Project {
   videoEmbedUrl?: string;
   image?: string;
   gallery?: string[];
+  metrics?: { value: string; label: string }[];
 }
 
 export const projects: Project[] = [
@@ -151,6 +152,11 @@ export const projects: Project[] = [
       "Added fail-closed role-based access control and a two-person false-positive workflow; wrote 66 engine tests across 7 merged PRs (~3,500 lines, 78 files)",
     ],
     githubUrl: "https://github.com/SWEthan098/HackNCAT-10.0",
+    metrics: [
+      { value: "1st", label: "Cisco track" },
+      { value: "66", label: "engine tests" },
+      { value: "9", label: "Postgres tables" },
+    ],
     videoEmbedUrl: "https://www.youtube.com/embed/RPMzkU6-tSg",
   },
   {
@@ -172,6 +178,11 @@ export const projects: Project[] = [
     bullets: [
       "Menucascade conversion (1,574 paths, 52 files, 0 failures), XML/DITA analyzer (1,826 files, 271,066 element instances), XML Book Analyzer linter (21 books), and a centralized screenshot comparison workflow for JMP 2027",
       "Built dry-run, audit logging, and validation into each tool, then shared results through dashboards and structured audit reports for team review",
+    ],
+    metrics: [
+      { value: "1,574", label: "paths converted" },
+      { value: "0", label: "failures" },
+      { value: "1,826", label: "files scanned" },
     ],
   },
   {
@@ -204,6 +215,10 @@ export const projects: Project[] = [
     ],
     // Drop TMCF photos into public/projects/tmcf/ and list them here, e.g.:
     // gallery: ["/projects/tmcf/pitch.jpg", "/projects/tmcf/team.jpg"],
+    metrics: [
+      { value: "1st", label: "nationwide" },
+      { value: "$10K", label: "prize" },
+    ],
   },
   {
     name: "PitchPad",
@@ -225,6 +240,10 @@ export const projects: Project[] = [
       "Wired Supabase (PostgreSQL + pgvector + Auth) supporting 2 user roles (Creator/Reviewer) and shareable pitch deck export",
     ],
     liveUrl: "https://pitchpadapp.vercel.app/",
+    metrics: [
+      { value: "1st", label: "Hack NCAT" },
+      { value: "<60s", label: "deck generation" },
+    ],
   },
   {
     name: "I Got Next",
@@ -237,6 +256,10 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://igotnextapp.vercel.app",
     image: "/projects/igotnext.png",
+    metrics: [
+      { value: "18", label: "routes shipped" },
+      { value: "3", label: "facility tiers" },
+    ],
   },
   {
     name: "Forte",
@@ -270,6 +293,97 @@ export const projects: Project[] = [
     ],
     demoUrl: "https://youtu.be/YxTLcg7js5w",
   },
+];
+
+export const impactStats = [
+  { value: "1,574", label: "menu paths auto-converted at JMP, zero failures" },
+  { value: "271K", label: "XML element instances analyzed by my DITA tooling" },
+  { value: "66", label: "engine tests written for Kairos" },
+  { value: "18", label: "routes shipped on I Got Next" },
+  { value: "30+", label: "students taught in an AI literacy workshop" },
+  { value: "Top 50", label: "UNCF HBCU STEM scholar nationwide" },
+];
+
+export const modes = [
+  {
+    file: "build.py",
+    title: "Build",
+    body: "AI systems, automation tooling and full-stack products. Python, FastAPI, Next.js, Supabase, and whatever the problem needs next.",
+    proof: "Kairos · JMP automation suite · PitchPad",
+  },
+  {
+    file: "found.md",
+    title: "Found",
+    body: "I sell what I build. Two companies, real customers, Stripe pipelines and 25+ cold outreach campaigns across two counties.",
+    proof: "I Got Next · Hicks Digital",
+  },
+  {
+    file: "teach.key",
+    title: "Teach",
+    body: "Workshops, a robotics team and campus programming. Whatever I learn, I pass on to whoever's coming up next.",
+    proof: "Boys 2 Men workshop · ACM Programs Chair · RoboJags",
+  },
+];
+
+export const storyTimeline = [
+  {
+    tag: "The first team",
+    date: "Aug. 2024 – May 2025 · Gaston, NC",
+    title: "Chartered RoboJags, our school's first FRC team",
+    body: "Led 10+ members to two Rookie All-Star awards, a state championship and the FRC World Championship in Houston.",
+  },
+  {
+    tag: "Head start",
+    date: "May 2025 · Weldon, NC",
+    title: "Two associate degrees before high school graduation",
+    body: "Finished an A.A. and an A.S. at Halifax Community College concurrently with my diploma.",
+  },
+  {
+    tag: "Aggie era",
+    date: "Aug. 2025 · Greensboro, NC",
+    title: "Started Computer Science at NC A&T",
+    body: "B.S. in Computer Science, minor in Supply Chain Management.",
+  },
+  {
+    tag: "Founder era",
+    date: "Jan. 2026 → now",
+    title: "Launched I Got Next and Hicks Digital",
+    body: "A pickup basketball platform live across multiple cities, and a studio building sites and automations for small businesses.",
+  },
+  {
+    tag: "First win",
+    date: "Mar. 2026",
+    title: "1st place at Hack NCAT with PitchPad",
+    body: "Led deployment and infrastructure for an AI pitch coach. Same month: named a UNCF Top 50 HBCU STEM scholar.",
+  },
+  {
+    tag: "Industry",
+    date: "May 2026 → now · Cary, NC",
+    title: "R&D intern at JMP (SAS Institute)",
+    body: "Built automation that converted 1,574 menu paths with zero failures, and was featured in the JMP R&D Development Update.",
+  },
+  {
+    tag: "Big stage",
+    date: "Jun. 2026",
+    title: "1st place and $10K at the HBCU Innovation Challenge",
+    body: "Pitched Scholar Shield to CSAA and Guidewire executives with Team dreamZ. Also selected as 1 of 120 for Truist Ascent.",
+  },
+  {
+    tag: "Latest",
+    date: "Nov. 2026",
+    title: "1st place at HackNCAT 10.0, Cisco track",
+    body: "Built the backend for Kairos, an AI-agent security platform, in three days with a team of four.",
+  },
+];
+
+export const trophies = [
+  { rank: "1st", title: "HackNCAT 10.0", detail: "Cisco track · Nov. 2026" },
+  { rank: "1st", title: "HBCU Innovation Challenge", detail: "$10K · Jun. 2026" },
+  { rank: "1st", title: "Hack NCAT", detail: "PitchPad · Mar. 2026" },
+  { rank: "Top 50", title: "UNCF STEM Innovation Summit", detail: "HBCU scholar · Mar. 2026" },
+  { rank: "1/120", title: "Truist Ascent Immersion", detail: "Selected nationwide · 2026" },
+  { rank: "2×", title: "FRC Rookie All-Star", detail: "RoboJags · 2025" },
+  { rank: "★", title: "FRC World Championship", detail: "Houston, TX · 2025" },
 ];
 
 export const certificate = {
