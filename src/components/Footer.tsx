@@ -89,15 +89,6 @@ export default function Footer() {
                 Schedule a Meeting
               </a>
               <a
-                href="https://tiktok.com/@trustyahwehh"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-[var(--color-muted)] hover:text-accent transition-colors duration-200 min-h-[44px] inline-flex items-center"
-                aria-label="TikTok profile @trustyahwehh"
-              >
-                TikTok
-              </a>
-              <a
                 href="https://www.instagram.com/hicksdigital_/"
                 target="_blank"
                 rel="noopener noreferrer"

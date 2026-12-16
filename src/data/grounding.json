@@ -37,6 +37,7 @@
         "Built XML/DITA analysis tooling that scanned 1,826 files and 271,066 element instances to surface unused element review candidates; a companion linter across 21 books caught a counting error before it shipped",
         "JMP-12987: standardized date formats across 37 JMP sample data tables and 72 columns; final validation showed no remaining flagged tables and unchanged row and column structures",
         "JMPDOC-3428: grew a screenshot task into a centralized comparison and review workflow for JMP 2027 accessibility and UI changes, with automated comparison statuses, side by side and difference review, retake tracking, and manual review fallbacks",
+        "Benchmarked Claude Code against GitHub Copilot on XML documentation tasks and drafted an AI adoption roadmap for the R&D organization",
         "Used AI as an engineering accelerator while owning success criteria, testing against real documentation, and validation; subject matter experts reviewed every tool before production use"
       ]
     },
@@ -58,7 +59,8 @@
       "highlights": [
         "Designed and shipped a 5 page marketing site for R. Hicks Landscaping LLC (Hampton Roads, VA): service pages, online booking, a photo gallery, and click to call/email contact",
         "Delivered an AI literacy workshop to 30+ students (Boys 2 Men, Roanoke Rapids, May 2026); drafted a GoHighLevel automation proposal for the GROW nonprofit serving Halifax County",
-        "Executed 25+ cold outreach campaigns across 2 counties; secured paid brand partnerships and AI consulting engagements with local businesses"
+        "Executed 25+ cold outreach campaigns across 2 counties; secured paid brand partnerships and AI consulting engagements with local businesses",
+        "Built and deployed a Claude API powered assistant (the chat widget on daylenhicks.com), designed to run for under $2/month at scale"
       ]
     },
     {
@@ -67,8 +69,8 @@
       "dates": "Jul. 2026 – Present",
       "location": "Greensboro, NC",
       "highlights": [
-        "Responsible for well being, academic success, and community development of residents in Aggie Suites F",
-        "Planned programming including an AI and Career Readiness Workshop Series and monthly community building events"
+        "Supports 48 residents in Aggie Suites F: well being, academic success, and community development",
+        "Runs monthly community building events and an AI and Career Readiness Workshop Series for residents"
       ]
     },
     {
