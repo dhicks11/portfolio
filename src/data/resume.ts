@@ -4,7 +4,7 @@ export const personalInfo = {
   email: "hicksdigital.dev@gmail.com",
   github: "https://github.com/dhicks11",
   linkedin: "https://linkedin.com/in/daylenhicks",
-  bio: "I'm a Computer Science student at NC A&T. I built Kairos, an AI-agent security platform that won 1st place at HackNCAT 10.0, and I Got Next, a pickup basketball platform live across multiple cities. I'm an R&D intern at JMP (SAS Institute), and I run Hicks Digital on the side, building sites and automations for small businesses.",
+  bio: "I'm a Computer Science student at NC A&T and an incoming Technology Intern at Wells Fargo for Summer 2027. Right now I build automation as a software engineering intern in JMP's R&D DevOps group, and I built Kairos, an AI-agent security platform that won 1st place at HackNCAT 10.0. I also run Hicks Digital, building websites and AI assistants for small businesses.",
 };
 
 export const highlights = [
@@ -14,9 +14,10 @@ export const highlights = [
 ];
 
 export const credentialTicker = [
-  { label: "Founder", value: "Hicks Digital" },
-  { label: "R&D Intern", value: "JMP (SAS Institute)" },
+  { label: "Incoming", value: "Wells Fargo Technology Intern" },
+  { label: "SWE Intern", value: "JMP (SAS Institute)" },
   { label: "1st Place", value: "HackNCAT 10.0" },
+  { label: "Founder", value: "Hicks Digital" },
 ];
 
 export const skills = [
@@ -53,18 +54,27 @@ export const skills = [
 
 export const experience = [
   {
+    company: "Wells Fargo",
+    role: "Technology Intern (Incoming)",
+    location: "Charlotte, NC",
+    dates: "Jun. 2027 – Aug. 2027",
+    bullets: [
+      "Accepted a Summer 2027 Technology Internship offer in December 2026",
+    ],
+  },
+  {
     company: "JMP Statistical Discovery (SAS Institute)",
-    role: "Technical Writing Intern, R&D DevOps",
+    role: "Software Engineering & Automation Intern, R&D DevOps",
     location: "Cary, NC",
     dates: "May 2026 – Present",
-    tech: "Python, JSL, Perl, XML/DITA, Oxygen XML, Perforce, Jira, Confluence",
+    tech: "Python, Jenkins, Perforce, XML/DITA, Oxygen XML, JSL, Jira, Agile",
     bullets: [
-      "Engineered Python menucascade automation for the FrameMaker-to-oXygen XML/DITA migration — a production run converted 1,574 menu paths across 52 files with 0 failures; featured in the JMP R&D Development Update",
-      "Built XML/DITA analysis tooling that scanned 1,826 files and 271,066 element instances to surface unused-element review candidates; a companion linter across 21 books caught a counting error before it shipped",
-      "JMP-12987: standardized date formats across 37 JMP sample data tables and 72 columns; final validation showed no remaining flagged tables and unchanged row and column structures",
-      "JMPDOC-3428: grew a screenshot task into a centralized comparison and review workflow for JMP 2027 accessibility and UI changes, with automated comparison statuses, side-by-side and difference review, retake tracking, and manual-review fallbacks",
+      "Engineered Python automation for the FrameMaker-to-oXygen XML/DITA migration that converted 1,574 legacy menu paths across 52 files with zero failures, eliminating an estimated 43–85 hours of manual work; featured in the JMP R&D Development Update",
+      "Built the XML Book Analyzer, a Python auditing platform that analyzed 21 documentation books and 1,700+ XML files and surfaced 2,592 content issues before production migration; delivered an interactive migration dashboard for leadership visibility",
+      "Developed bulk update tooling that converted 83 date/time columns across 47 sample tables to ISO format with zero remaining failures, and analyzed downstream impact on source code and screenshot workflows",
+      "JMPDOC-3428: grew a screenshot task into a centralized comparison and review workflow for JMP 2027 accessibility and UI changes, with automated comparison statuses, side-by-side and difference review, and retake tracking",
       "Benchmarked Claude Code against GitHub Copilot on XML documentation tasks and drafted an AI adoption roadmap for the R&D organization",
-      "Used AI as an engineering accelerator (prototyping, edge cases, unfamiliar tech) while owning success criteria, testing against real documentation, and validation; subject-matter experts reviewed every tool before production use. Turned manual steps into dry-run workflows, linters, dashboards, and audit reports",
+      "Presented this work at the COE Undergraduate Experiences Expo (Nov. 2026); year-round role at about 20 hours a week during the semester, alongside RA duties and a full course load",
     ],
   },
   {
@@ -81,10 +91,11 @@ export const experience = [
   },
   {
     company: "Hicks Digital",
-    role: "Founder | Web Development, AI Consulting & Workshops",
+    role: "Founder & AI Consultant",
     location: "Remote / Greensboro, NC",
     dates: "Jan. 2026 – Present",
     bullets: [
+      "Run the full client engagement: scope requirements, present proposals, build Next.js sites and Claude API assistants, and support clients after launch",
       "Designed and shipped a 5-page marketing site for R. Hicks Landscaping LLC (Hampton Roads, VA) — service pages, online booking, a photo gallery, and click-to-call/email contact — giving a local landscaping business a professional web presence and lead funnel",
       "Delivered AI literacy workshop to 30+ students (Boys 2 Men, Roanoke Rapids, May 2026); drafted GoHighLevel automation proposal for GROW nonprofit serving Halifax County",
       "Executed 25+ cold outreach campaigns across 2 counties; secured paid brand partnerships and AI consulting engagements with local businesses",
@@ -94,12 +105,14 @@ export const experience = [
   },
   {
     company: "North Carolina A&T State University — Aggie Suites F",
-    role: "Resident Assistant",
+    role: "Resident Advisor",
     location: "Greensboro, NC",
     dates: "Jul. 2026 – Present",
     bullets: [
-      "Support 48 residents in Aggie Suites F — well-being, academic success, and community development",
-      "Run monthly community-building events and an AI & Career Readiness Workshop Series for residents",
+      "Lead a community of 48 residents across the full academic year, supporting academic success, personal development, and a safe, inclusive living environment",
+      "Planned and ran a Career Fair Preparation Program with fellow RAs (Sept. 2026): an interactive bulletin board, resume resources, and professional development content ahead of the fall career fair",
+      "Run a monthly AI & Career Readiness Workshop Series using the AGGIE programming framework, door decks, and themed bulletin boards",
+      "Started an RA of the Month recognition program for the Aggie Suites F RA team; trained in crisis response, conflict resolution, and fire safety, and cover weekly desk and weekend duty rotations",
     ],
   },
   {
@@ -146,6 +159,7 @@ export const projects: Project[] = [
     tech: ["FastAPI", "Python 3.13", "Next.js", "React", "Supabase", "PostgreSQL", "Railway", "Groq"],
     bullets: [
       "Built the core backend of an AI-agent security platform in a 4-person, 3-day hackathon — won 1st place in Cisco's \"Securing the Future of Human-AI Coexistence\" track at HackNCAT 10.0 (Architect tier)",
+      "Tested against 48 simulated attacks: without Kairos all 48 reached the AI; with its 4 defense layers only 1 got through. Risk checks run in 0.1 ms with 0 false positives across 148 normal users, and judges attacked the live demo from their phones",
       "Designed a 9-table Postgres schema with row-level security and shipped 7 production migrations on Supabase, deployed via FastAPI on Railway",
       "Built a rule-based correlation engine that links login, phishing, and AI-agent alerts into one incident with code-computed risk scores — so an AI that gets fooled can't talk its way down to a lower threat level",
       "Implemented a tamper-evident audit log using a SHA-256 hash chain, with an API endpoint that finds the first altered record",
@@ -157,7 +171,7 @@ export const projects: Project[] = [
   },
   {
     name: "TruBen — Benefits, Made Clear",
-    event: "Truist Ascent Immersion",
+    event: "2nd Place, $1K — Truist Ascent Hackathon",
     date: "Oct. 2026",
     tech: ["React", "Vite", "Tailwind", "FastAPI", "Retrieval (RAG)", "Mock Workday API"],
     bullets: [
@@ -169,17 +183,17 @@ export const projects: Project[] = [
   {
     name: "JMP Documentation Automation Suite",
     event: "JMP Statistical Discovery (SAS)",
-    date: "May – Aug. 2026",
-    tech: ["Python", "JSL", "XML/DITA", "Oxygen XML", "Perforce", "Dashboards"],
+    date: "May 2026 – Present",
+    tech: ["Python", "Jenkins", "JSL", "XML/DITA", "Oxygen XML", "Perforce", "Dashboards"],
     bullets: [
-      "Menucascade conversion (1,574 paths, 52 files, 0 failures), XML/DITA analyzer (1,826 files, 271,066 element instances), XML Book Analyzer linter (21 books), and a centralized screenshot comparison workflow for JMP 2027",
+      "Menu path conversion (1,574 paths, 52 files, 0 failures), the XML Book Analyzer (21 books, 1,700+ files, 2,592 issues found), ISO date tooling (83 columns, 47 tables), and a centralized screenshot comparison workflow for JMP 2027",
       "Built dry-run, audit logging, and validation into each tool, then shared results through dashboards and structured audit reports for team review",
     ],
   },
   {
     name: "I Got Next Court Digital Twin",
     event: "OpenUSD / NVIDIA Omniverse",
-    date: "2026",
+    date: "Nov. 2026",
     tech: ["Python", "OpenUSD", "NVIDIA Omniverse", "Validation"],
     bullets: [
       "Turns a pickup court listing into an animated 3D scene and blocks export until a dry-run validation pass succeeds, so bad listing data never becomes a scene",
@@ -300,19 +314,24 @@ export const education = [
 ];
 
 export const activities = [
+  "Wells Fargo Technology Intern, Summer 2027 (offer accepted Dec. 2026)",
   "HackNCAT 10.0 (Nov. 2026) — 1st Place, Cisco Track (Kairos)",
+  "Truist Ascent Hackathon (Oct. 2026) — 2nd Place, $1K (Benefits, Made Clear)",
   "HBCU Innovation Challenge (TMCF/CSAA/Guidewire, Jun. 2026) — 1st Place, $10K",
-  "TMCF Leadership Institute 2026 — Coaching Academy",
-  "UNCF STEM Innovation Summit — Top 50 HBCU Scholar Nationwide (Mar. 2026)",
+  "Hack NCAT (Mar. 2026) — 1st Place (PitchPad)",
+  "TMCF Leadership Institute Scholar (Sept. 2026) — Coaching Academy",
+  "UNCF STEM Scholar — Top 50 HBCU Nationwide (2026)",
   "Truist Ascent Immersion (TMCF x Truist) — 1 of 120 Selected Nationwide (Jun. – Oct. 2026)",
+  "ACM NC A&T — Programs Chair, Executive Board (Aug. 2025 – Present)",
+  "Claude Builders Club — Programming Chair (Nov. 2026 – Present)",
+  "GDG on Campus NC A&T — Former Marketing Director, Executive Board",
   "JMP Academy Certified (May 2026)",
-  "UNCF AI Certificate",
-  "ACM Programs Chair",
-  "NSBE",
-  "Hack NCAT 1st Place",
-  "FRC World Championship",
+  "UNCF AI Certificate (2026)",
+  "IBM AI Literacy (2026)",
+  "SAS Programming Certification (In Progress)",
   "FidHacks @ Fidelity",
-  "GDG",
+  "FRC World Championship",
+  "NSBE",
 ];
 
 export const navLinks = [

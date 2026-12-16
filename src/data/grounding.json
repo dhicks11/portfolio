@@ -28,17 +28,27 @@
   ],
   "experience": [
     {
+      "company": "Wells Fargo",
+      "role": "Technology Intern (Incoming)",
+      "dates": "Jun. 2027 – Aug. 2027",
+      "location": "Charlotte, NC",
+      "highlights": [
+        "Accepted a Summer 2027 Technology Internship offer in December 2026"
+      ]
+    },
+    {
       "company": "JMP Statistical Discovery (SAS Institute)",
-      "role": "Technical Writing Intern, R&D DevOps",
-      "dates": "May 2026 – Present",
+      "role": "Software Engineering & Automation Intern, R&D DevOps",
+      "dates": "May 2026 – Present (year round, about 20 hours a week during the semester)",
       "location": "Cary, NC",
       "highlights": [
-        "Engineered Python menucascade automation for the FrameMaker to oXygen XML/DITA migration — a production run converted 1,574 menu paths across 52 files with 0 failures; featured in the JMP R&D Development Update",
-        "Built XML/DITA analysis tooling that scanned 1,826 files and 271,066 element instances to surface unused element review candidates; a companion linter across 21 books caught a counting error before it shipped",
-        "JMP-12987: standardized date formats across 37 JMP sample data tables and 72 columns; final validation showed no remaining flagged tables and unchanged row and column structures",
-        "JMPDOC-3428: grew a screenshot task into a centralized comparison and review workflow for JMP 2027 accessibility and UI changes, with automated comparison statuses, side by side and difference review, retake tracking, and manual review fallbacks",
+        "Engineered Python automation for the FrameMaker to oXygen XML/DITA migration that converted 1,574 legacy menu paths across 52 files with zero failures, eliminating an estimated 43 to 85 hours of manual work; featured in the JMP R&D Development Update",
+        "Built the XML Book Analyzer, a Python auditing platform that analyzed 21 documentation books and 1,700+ XML files and surfaced 2,592 content issues before production migration; delivered an interactive migration dashboard for leadership visibility",
+        "Developed bulk update tooling that converted 83 date/time columns across 47 sample tables to ISO format with zero remaining failures, and analyzed downstream impact on source code and screenshot workflows",
+        "JMPDOC-3428: grew a screenshot task into a centralized comparison and review workflow for JMP 2027 accessibility and UI changes, with automated comparison statuses, side by side and difference review, and retake tracking",
         "Benchmarked Claude Code against GitHub Copilot on XML documentation tasks and drafted an AI adoption roadmap for the R&D organization",
-        "Used AI as an engineering accelerator while owning success criteria, testing against real documentation, and validation; subject matter experts reviewed every tool before production use"
+        "Presented the work at the COE Undergraduate Experiences Expo (Nov. 2026)",
+        "Tools: Python, Jenkins, Perforce, XML/DITA, Oxygen XML, JSL, Jira, Agile"
       ]
     },
     {
@@ -53,10 +63,11 @@
     },
     {
       "company": "Hicks Digital",
-      "role": "Founder, Web Development, AI Consulting & Workshops",
+      "role": "Founder & AI Consultant",
       "dates": "Jan. 2026 – Present",
       "location": "Remote / Greensboro, NC",
       "highlights": [
+        "Runs the full client engagement: scopes requirements, presents proposals, builds Next.js sites and Claude API assistants, and supports clients after launch",
         "Designed and shipped a 5 page marketing site for R. Hicks Landscaping LLC (Hampton Roads, VA): service pages, online booking, a photo gallery, and click to call/email contact",
         "Delivered an AI literacy workshop to 30+ students (Boys 2 Men, Roanoke Rapids, May 2026); drafted a GoHighLevel automation proposal for the GROW nonprofit serving Halifax County",
         "Executed 25+ cold outreach campaigns across 2 counties; secured paid brand partnerships and AI consulting engagements with local businesses",
@@ -65,12 +76,14 @@
     },
     {
       "company": "North Carolina A&T State University — Aggie Suites F",
-      "role": "Resident Assistant",
+      "role": "Resident Advisor",
       "dates": "Jul. 2026 – Present",
       "location": "Greensboro, NC",
       "highlights": [
-        "Supports 48 residents in Aggie Suites F: well being, academic success, and community development",
-        "Runs monthly community building events and an AI and Career Readiness Workshop Series for residents"
+        "Leads a community of 48 residents across the full academic year, supporting academic success, personal development, and a safe, inclusive living environment",
+        "Planned and ran a Career Fair Preparation Program with fellow RAs (Sept. 2026): an interactive bulletin board, resume resources, and professional development content ahead of the fall career fair",
+        "Runs a monthly AI and Career Readiness Workshop Series using the AGGIE programming framework, door decks, and themed bulletin boards",
+        "Started an RA of the Month recognition program for the Aggie Suites F RA team; trained in crisis response, conflict resolution, and fire safety; covers weekly desk and weekend duty rotations"
       ]
     },
     {
@@ -102,13 +115,14 @@
         "AI agent security platform: detects prompt injection and social engineering attacks against AI assistants with email/file/action access, correlates related alerts into one incident, and keeps a human in the loop for any disruptive action",
         "Daylen owned the core backend: a 9 table Postgres schema with row level security on Supabase, a rule based correlation and risk scoring engine (code computed, not AI judged), a tamper evident SHA-256 hash chain audit log, and a human approval system with phone approvals, timeouts, a two person rule, and reversible containment",
         "Stack: FastAPI on Railway, Next.js/React/TypeScript on Vercel, Supabase Postgres, Groq and Anthropic LLMs for the read only AI analyst",
-        "7 merged PRs, about 3500 lines across 78 files, 66 engine tests"
+        "7 merged PRs, about 3500 lines across 78 files, 66 engine tests",
+        "Tested against 48 simulated attacks: without Kairos all 48 reached the AI; with its 4 defense layers only 1 got through. Risk checks run in 0.1 ms with 0 false positives across 148 normal users, and judges attacked the live demo from their phones"
       ],
       "link": "https://github.com/SWEthan098/HackNCAT-10.0"
     },
     {
       "name": "TruBen (Benefits, Made Clear)",
-      "context": "Truist Ascent Immersion",
+      "context": "2nd Place, $1K, Truist Ascent Hackathon (part of the Truist Ascent Immersion)",
       "dates": "Oct. 2026",
       "highlights": [
         "AI benefits guide for new hires following Discover, Understand, Decide: a short quiz, plain language answers that cite the source document, page, and passage, and three packages (Essential, Balanced, Comprehensive) leading to a personal enrollment checklist",
@@ -119,16 +133,16 @@
     {
       "name": "JMP Documentation Automation Suite",
       "context": "JMP Statistical Discovery (SAS)",
-      "dates": "May to Aug. 2026",
+      "dates": "May 2026 – Present",
       "highlights": [
-        "Menucascade conversion, XML/DITA analyzer, XML Book Analyzer linter, and a centralized screenshot comparison workflow, each with dry run, audit logging, and validation"
+        "Menu path conversion, the XML Book Analyzer, ISO date tooling, and a centralized screenshot comparison workflow, each with dry run, audit logging, and validation"
       ],
       "link": ""
     },
     {
       "name": "I Got Next Court Digital Twin",
       "context": "OpenUSD / NVIDIA Omniverse",
-      "dates": "2026",
+      "dates": "Nov. 2026",
       "highlights": [
         "Turns a pickup court listing into an animated 3D scene and blocks export until a dry run validation pass succeeds"
       ],
@@ -255,6 +269,42 @@
       "name": "Truist Ascent Immersion (TMCF x Truist)",
       "result": "Selected, 1 of 120 nationwide",
       "date": "Jun. 2026 – Oct. 2026"
+    },
+    {
+      "name": "Truist Ascent Hackathon",
+      "result": "2nd Place, $1K (Benefits, Made Clear)",
+      "date": "Oct. 2026"
+    },
+    {
+      "name": "TMCF Leadership Institute",
+      "result": "Scholar, Coaching Academy",
+      "date": "Sept. 2026"
     }
+  ],
+  "leadership": [
+    {
+      "role": "Programs Chair, Executive Board",
+      "organization": "ACM, NC A&T Chapter",
+      "dates": "Aug. 2025 – Present",
+      "summary": "Plans and leads technical workshops, networking events, and Portfolio Night connecting engineering students with industry professionals"
+    },
+    {
+      "role": "Programming Chair, Leadership Team",
+      "organization": "Claude Builders Club",
+      "dates": "Nov. 2026 – Present",
+      "summary": ""
+    },
+    {
+      "role": "Former Marketing Director, Executive Board",
+      "organization": "GDG on Campus NC A&T",
+      "dates": "",
+      "summary": ""
+    }
+  ],
+  "certifications": [
+    "JMP Academy Certified (May 2026)",
+    "UNCF AI Certificate (2026)",
+    "IBM AI Literacy (2026)",
+    "SAS Programming Certification (in progress)"
   ]
 }

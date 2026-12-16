@@ -77,7 +77,7 @@ export default function Hero() {
               className="inline-flex items-center gap-2.5 mb-5 rounded-md border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-1.5 text-xs font-mono text-[var(--color-muted)]"
             >
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
-              Currently: R&amp;D Intern @ JMP (SAS) &middot; Shipping Hicks Digital client work
+              Incoming Technology Intern @ Wells Fargo &middot; Summer 2027
             </motion.div>
 
             <motion.h1
