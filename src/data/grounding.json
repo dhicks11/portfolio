@@ -92,8 +92,8 @@
       "dates": "Feb. 2026 – Present",
       "location": "Remote",
       "highlights": [
-        "Benchmarked output quality across 3 LLMs (Claude, Gemini, ChatGPT) using structured evaluation criteria to identify performance gaps and select optimal models for production",
-        "Performed RLHF style feedback rating and ranking hundreds of model responses; cleaned and curated training datasets to improve pipeline accuracy"
+        "Benchmarks output quality across 3 LLMs (Claude, Gemini, ChatGPT) using structured evaluation criteria to identify performance gaps and select optimal models for production use cases",
+        "Performs RLHF style feedback, rating and ranking hundreds of model responses; cleans and curates training datasets to reduce noise and improve pipeline accuracy"
       ]
     },
     {
@@ -188,6 +188,26 @@
         "5 interactive games (salary negotiation vs. live AI, job offer math, budgeting, freelance taxes, 30 year portfolio sim); shipped zero login with server side scoring in under 24 hours"
       ],
       "link": ""
+    },
+    {
+      "name": "Aggie Aid",
+      "context": "NC A&T",
+      "dates": "2026",
+      "highlights": [
+        "Student resource platform for North Carolina A&T students to access campus tools and information, built with Next.js, React, Tailwind CSS, and Vercel"
+      ],
+      "link": "https://aggie-aid.vercel.app/"
+    },
+    {
+      "name": "SurgiControl Robot Arm Dashboard",
+      "context": "J&J Hackathon",
+      "dates": "2026",
+      "highlights": [
+        "Sole developer on a 4 person team; designed, architected, and built the technical solution end to end while teammates focused on research and presentation",
+        "Real time 3D surgical robot arm dashboard for Johnson & Johnson that lets users save and replay precise arm positions, with CSV export of arm placement coordinates",
+        "Stack: Python, Streamlit, Plotly, Pandas, Three.js"
+      ],
+      "link": "https://youtu.be/YxTLcg7js5w"
     }
   ],
   "skills": {
@@ -211,6 +231,8 @@
       "Git",
       "GitHub",
       "Jenkins",
+      "Supabase",
+      "Vercel",
       "Perforce (P4V)",
       "Jira",
       "Confluence",
@@ -219,6 +241,16 @@
       "WinMerge",
       "Docker",
       "Airtable"
+    ],
+    "libraries_and_platforms": [
+      "Firebase",
+      "Streamlit",
+      "NumPy",
+      "Pandas",
+      "Plotly",
+      "Tableau",
+      "Stripe",
+      "AI Tools (Claude, Gemini, ChatGPT)"
     ],
     "cloud": [
       "AWS (EC2, Amazon Bedrock)",
@@ -305,6 +337,7 @@
     "JMP Academy Certified (May 2026)",
     "UNCF AI Certificate (2026)",
     "IBM AI Literacy (2026)",
+    "SJECCD AI Session Certificate, San Jose Evergreen Community College District (Mar. 2026)",
     "SAS Programming Certification (in progress)"
   ]
 }
