@@ -177,7 +177,7 @@
         "Next.js/Vercel frontend, FastAPI/Railway backend, OpenAI Whisper + GPT-4o to auto generate pitch decks in under 60 seconds",
         "Supabase (PostgreSQL + pgvector + Auth) with 2 user roles; Groq for low latency coaching on a 1 to 10 scale"
       ],
-      "link": ""
+      "link": "https://pitchpadapp.vercel.app/"
     },
     {
       "name": "Forte",
