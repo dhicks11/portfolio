@@ -238,7 +238,6 @@
       "Confluence",
       "VS Code",
       "Oxygen XML",
-      "WinMerge",
       "Docker",
       "Airtable"
     ],
@@ -336,8 +335,10 @@
   "certifications": [
     "JMP Academy Certified (May 2026)",
     "UNCF AI Certificate (2026)",
-    "IBM AI Literacy (2026)",
-    "SJECCD AI Session Certificate, San Jose Evergreen Community College District (Mar. 2026)",
-    "SAS Programming Certification (in progress)"
+    "IBM AI Literacy (Nov. 2026)",
+    "Claude Academy: Claude 101, Anthropic (Jul. 2026)",
+    "Claude Academy: AI Fluency: Framework and Foundations, Anthropic (Jul. 2026)",
+    "Building Trustable AI at 100 MPH, Google AI Learning Lab (Apr. 2026)",
+    "SJECCD AI Session Certificate, San Jose Evergreen Community College District (Mar. 2026)"
   ]
 }
