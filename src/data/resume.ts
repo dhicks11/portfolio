@@ -96,7 +96,7 @@ export const experience = [
     dates: "Jan. 2026 – Present",
     bullets: [
       "Run the full client engagement: scope requirements, present proposals, build Next.js sites and Claude API assistants, and support clients after launch",
-      "Designed and shipped a 5-page marketing site for R. Hicks Landscaping LLC (Hampton Roads, VA) — service pages, online booking, a photo gallery, and click-to-call/email contact — giving a local landscaping business a professional web presence and lead funnel",
+      "Designed and shipped a 5-page marketing site for R. Hicks Landscaping LLC (Hampton Roads, VA) — service pages, a photo gallery, and click-to-call/email contact — giving a local landscaping business a professional web presence and lead funnel",
       "Delivered AI literacy workshop to 30+ students (Boys 2 Men, Roanoke Rapids, May 2026); drafted GoHighLevel automation proposal for GROW nonprofit serving Halifax County",
       "Executed 25+ cold outreach campaigns across 2 counties; secured paid brand partnerships and AI consulting engagements with local businesses",
       "Built and deployed a Claude API–powered assistant (the chat widget on this site), designed to run for under $2/month at scale",

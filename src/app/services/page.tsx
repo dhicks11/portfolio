@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import LeadRescue from "@/components/LeadRescue";
+import { faqs as leadRescueFaqs, pricing as leadRescuePricing } from "@/data/leadRescue";
 
 export const metadata: Metadata = {
   title: "Web Design, Local SEO & AI Automation in North Carolina | Hicks Digital",
@@ -94,6 +96,16 @@ const serviceJsonLd = {
     "@type": "OfferCatalog",
     name: "Hicks Digital Services",
     itemListElement: [
+      ...leadRescuePricing.tiers.map((tier) => ({
+        "@type": "Offer",
+        priceSpecification: {
+          "@type": "UnitPriceSpecification",
+          price: tier.monthly,
+          priceCurrency: "USD",
+          unitText: "MONTH",
+        },
+        itemOffered: { "@type": "Service", name: tier.name },
+      })),
       {
         "@type": "Offer",
         price: "10",
@@ -149,7 +161,7 @@ const serviceJsonLd = {
 const faqJsonLd = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: faqs.map((faq) => ({
+  mainEntity: [...faqs, ...leadRescueFaqs].map((faq) => ({
     "@type": "Question",
     name: faq.question,
     acceptedAnswer: { "@type": "Answer", text: faq.answer },
@@ -386,6 +398,9 @@ export default function ServicesPage() {
             <a href="#career" className="text-sm text-muted hover:text-accent transition-colors">
               Career Services
             </a>
+            <a href="#lead-rescue" className="text-sm text-muted hover:text-accent transition-colors">
+              Lead Rescue
+            </a>
             <a href="#services" className="text-sm text-muted hover:text-accent transition-colors">
               Business Solutions
             </a>
@@ -432,7 +447,8 @@ export default function ServicesPage() {
               We build websites that rank on Google, get you found on Google
               Maps, and automate your client follow-up — for small businesses
               and professionals in Greensboro, Halifax County, and across North
-              Carolina. Built by someone from the community, for the community.
+              Carolina. For trades, Lead Rescue texts back the callers you miss.
+              Built by someone from the community, for the community.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mt-10">
               <a
@@ -563,6 +579,11 @@ export default function ServicesPage() {
             ))}
           </div>
         </section>
+
+        {/* Divider */}
+        <div className="h-px bg-gradient-to-r from-transparent via-card-border to-transparent mx-6 md:mx-12 lg:mx-24" />
+
+        <LeadRescue />
 
         {/* Divider */}
         <div className="h-px bg-gradient-to-r from-transparent via-card-border to-transparent mx-6 md:mx-12 lg:mx-24" />
