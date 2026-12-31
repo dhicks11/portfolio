@@ -18,7 +18,7 @@ const projects = [
   {
     label: "I Got Next",
     href: "https://igotnextapp.vercel.app",
-    description: "Real-time basketball court finder with GPS check-ins",
+    description: "Greensboro pickup runs. First hosted runs in March",
     tag: "Live App",
   },
   {

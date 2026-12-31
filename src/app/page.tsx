@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Marquee from "@/components/Marquee";
 import Projects from "@/components/Projects";
+import WhatsNext from "@/components/WhatsNext";
 import Footer from "@/components/Footer";
 
 const tickerItems = [
@@ -27,6 +28,7 @@ export default function Home() {
       <main id="main-content">
         <Hero />
         <Marquee items={tickerItems} />
+        <WhatsNext />
         <Projects limit={3} showViewAll />
       </main>
       <Footer />

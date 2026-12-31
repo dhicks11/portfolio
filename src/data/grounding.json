@@ -55,10 +55,12 @@
       "company": "I Got Next",
       "role": "Founder & Lead Developer",
       "dates": "Jan. 2026 – Present",
-      "location": "Remote",
+      "location": "Greensboro, NC",
       "highlights": [
-        "Built and scaled a full stack pickup basketball platform (Next.js, TypeScript, React, Firebase, Stripe, Google Maps API, Airtable) live across multiple cities; shipped 18 routes including player map, facility dashboard, admin panel, and public profiles",
-        "Engineered a B2B Stripe pipeline targeting YMCAs and parks and rec departments with 3 facility pricing tiers ($199 to $699/mo) and a $5.99/mo player Pro tier; integrated Airtable for facility lead capture and CRM"
+        "Pivoted from a facility SaaS to a Greensboro pickup runs network starting at NC A&T: recurring 3v3 and 5v5 runs where players claim a spot and see who's in before they head to the court",
+        "Live now: court finding, GPS check-in, free player stats, a navy redesign, and a runs page where anyone can start a run. Daylen's first hosted runs are set for March 2027 in Greensboro. Rankings (#1 at A&T, in Greensboro, at your school) are coming soon with no set date",
+        "Built with a team of scheduled AI agents (head engineer, backend, web, platform, QA and security, growth) that coordinate through GitHub issues and pull requests, with CI checks and founder review before every merge",
+        "Tools: Next.js, TypeScript, React, Firebase, Express, Stripe, Google Maps API. Instagram: @igotnext.app. App: igotnextapp.vercel.app"
       ]
     },
     {
