@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 const projects = [
   {
     label: "I Got Next",
-    href: "https://igotnextapp.vercel.app",
+    href: "https://igotnext.run",
     description: "Greensboro pickup runs. First hosted runs in March",
     tag: "Live App",
   },

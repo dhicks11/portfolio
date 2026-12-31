@@ -42,7 +42,7 @@ export default function WhatsNext() {
           </div>
           <div className="flex flex-wrap gap-3">
             <a
-              href="https://igotnextapp.vercel.app"
+              href="https://igotnext.run"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center rounded-full bg-white text-[var(--color-accent-dark)] px-6 py-3 text-sm font-semibold hover:bg-white/90 transition-colors"

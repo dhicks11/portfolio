@@ -88,7 +88,7 @@ export const experience = [
       "Shipped court finding, GPS check-in, free player stats, a navy redesign, and a live runs page where anyone can start a run; first hosted runs are set for March 2027, with rankings next",
       "Run a team of scheduled AI agents (head engineer, backend, web, platform, QA and security, growth) that coordinate through GitHub issues and pull requests, with backend, Firestore rules, and web checks in CI; I review and merge every change",
     ],
-    liveUrl: "https://igotnextapp.vercel.app",
+    liveUrl: "https://igotnext.run",
   },
   {
     company: "Hicks Digital",
@@ -253,7 +253,7 @@ export const projects: Project[] = [
       "Live now: court finding, GPS check-in, free player stats, and a runs page where anyone can start a run. First hosted runs are in March 2027; rankings are coming soon",
       "Built with a team of scheduled AI agents that work through GitHub issues and pull requests, gated by CI and founder review",
     ],
-    liveUrl: "https://igotnextapp.vercel.app",
+    liveUrl: "https://igotnext.run",
     image: "/projects/igotnext.png",
   },
   {
